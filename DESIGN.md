@@ -96,18 +96,25 @@ El plan Starter además limita el archivo a **3 páginas en total**, así que se
 - Horarios de atención
 - Alias bancario real para la transferencia de seña
 - Testimonios reales de pacientes (se usaron 3 de ejemplo)
-- Fotografía real (todas las imágenes son bloques placeholder "Foto / Imagen", listos para reemplazar)
+- Fotografía real: se generaron fotos de stock con IA (Figma AI, vía `generate_image`) para los lugares donde no había foto — hero de Inicio, las 4 tarjetas de categoría, retrato de la Dra. Esteves (ilustrativo, sin parecido real) y 4 fotos de instalaciones. Están en `mockup/assets/` (`hero-spa.png`, `cat-*.png`, `doctor-portrait.png`, `instalacion-*.png`) listas para reemplazar por fotografía real del consultorio apenas esté disponible.
 
 ## Contenido ya confirmado y usado
 
 - Texto institucional (misión) provisto por el cliente, usado en el hero y en el banner de ubicación.
-- Categorías y tratamientos reales: Cejas y Pestañas (Micropigmentación), Uñas (Soft Gel, Semipermanente, Kapping, Esculpidas, Tradicional, Retirado/Arreglo, Belleza de manos y pies), Masajes (Yoga Facial, Reiki, Drenaje Linfático), Tratamientos cosmetológicos faciales (Hifu Facial), Tratamientos Corporales (Hifu Corporal/Liposonix, Depilación definitiva Láser Candela).
+- Categorías y tratamientos reales: Cejas y Pestañas (Micropigmentación), Uñas (Soft Gel, Semipermanente, Kapping, Esculpidas, Tradicional, Retirado/Arreglo, Belleza de manos y pies), Masajes/Bienestar (Yoga Facial, Reiki, Drenaje Linfático), Tratamientos Corporales (Hifu Corporal/Liposonix, Depilación definitiva Láser Candela).
+- **Catálogo de Rostro y Cuerpo ampliado desde las dos carpetas de Drive** que había compartido el cliente: no eran fotos sueltas, sino gráficas de Instagram ("Historia de Instagram...") con el nombre y la descripción de cada tratamiento. De ahí se sacaron ~20 tratamientos faciales reales (Radiesse/Nuit, Fraxface, Surco Nasogeniano, HArmonyCa, Armonización Facial, Marcación Mandibular, Long Lasting, Código de Barras, Sonrisa Gingival con Botox, Relleno de Ojeras, PRP Facial, Dermapen, Skinbooster, Mesoterapia Francesa, Rinomodelación sin Cirugía, Relleno y Perfilado de Labios, Ellanse, Mesopeel de Ojeras, Relleno de Mentón, Pómulos) y 6 corporales (Mesoterapia Corporal, Hiperhidrosis con Toxina Botulínica, Fosfatidilcolina, Peptonas, Carboxiterapia, Endopeel en Glúteos), ya cargados en `servicios.html`. Precios siguen "a confirmar".
 - Ubicación: 1ro de Mayo 301, Concordia, Entre Ríos, Argentina.
 - Instagram: @maruesteves.estetica.
 - Identidad del logo (monograma "ME" en taupe, script delicado) usada como base de la paleta y tipografía.
 - Seña del turno: transferencia bancaria a un alias por el 50% del precio, verificación manual (no hay cobro automatizado todavía).
 
+## Notas para cuando se programe (no son parte de este diseño)
+
+- **Mails transaccionales con Resend:** el cliente confirmó que el envío de mails (confirmación de turno, aviso de seña pendiente/confirmada, etc.) se va a implementar con [Resend](https://resend.com) cuando se programe el sistema real. No afecta el diseño de las pantallas — se deja anotado acá para que quien programe lo tenga en cuenta al definir los eventos que disparan cada mail.
+- **Selección de profesional en el flujo de turnos:** confirmado con el cliente que la lista de profesionales de `turno-2-profesional.html` (hoy placeholder + "Cualquier profesional disponible") se va a cargar dinámicamente desde los empleados dados de alta en el panel admin (`admin-empleados.html` / `admin-servicios.html`), filtrados por quién realiza el servicio elegido en el paso 1.
+
 ## Decisiones de diseño
 
 - Dirección visual "Spa Boutique Minimalista": paleta cálida neutra, mucho espacio en blanco, tipografía editorial — elegido por ser coherente con el logo existente y el tono del Instagram del consultorio, en vez de un estilo más clínico-frío o de lujo oscuro (opciones descartadas con el cliente).
 - 3 páginas de Figma (en vez de una por grupo de pantallas) por el límite del plan Starter.
+- El cambio de categoría en `servicios.html` tiene una transición de fundido (fade + leve desplazamiento, ~160ms) en vez de un corte abrupto, a pedido del cliente.

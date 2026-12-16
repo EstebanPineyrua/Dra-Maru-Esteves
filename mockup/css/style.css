@@ -82,8 +82,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 .badge-vencido { background: var(--danger-bg); color: var(--danger-text); }
 
 /* ---------- Category tab ---------- */
-.tab { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: var(--r-md); font-size: 14px; font-weight: 500; border: 1px solid var(--border-default); background: var(--bg-white); color: var(--text-secondary); cursor: pointer; }
+.tab { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: var(--r-md); font-size: 14px; font-weight: 500; border: 1px solid var(--border-default); background: var(--bg-white); color: var(--text-secondary); cursor: pointer; transition: background .15s ease, color .15s ease, border-color .15s ease; }
 .tab.active { background: var(--brand-taupe); color: var(--text-on-brand); border-color: var(--brand-taupe); }
+.cat-panel { transition: opacity .18s ease, transform .18s ease; }
+.cat-panel.fade-out { opacity: 0; transform: translateY(6px); }
 
 /* ---------- Input ---------- */
 .field { display: flex; flex-direction: column; gap: 6px; }
