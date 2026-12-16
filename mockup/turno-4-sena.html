@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservar turno · Seña por transferencia — Maru Esteves</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="turno-shell">
+  <div class="turno-topbar">
+    <a href="turno-3-resumen.html" class="btn-ghost" style="font-size:18px;">←</a>
+    <strong style="font-size:15px;">Reservar turno</strong>
+  </div>
+  <div class="turno-steps">
+    <div class="step done"></div><div class="step done"></div><div class="step done"></div><div class="step active"></div><div class="step"></div>
+  </div>
+  <div class="turno-body">
+    <div>
+      <span class="eyebrow">Paso 4 de 5</span>
+      <h2 style="font-size:24px;margin-top:6px;">Seña para confirmar tu turno</h2>
+    </div>
+
+    <p style="font-size:14px;color:var(--text-secondary);line-height:1.6;">
+      Transferí el monto de la seña al siguiente alias bancario. Una vez recibida, el consultorio confirma tu turno manualmente (por ahora la verificación no es automática).
+    </p>
+
+    <div class="transfer-box">
+      <span style="font-size:13px;color:var(--text-secondary);">Alias para transferir</span>
+      <div class="transfer-alias">MARU.ESTETICA.ALIAS (placeholder)</div>
+      <span style="font-size:13px;color:var(--text-secondary);">Monto de la seña (50%)</span>
+      <div style="font-family:var(--font-serif);font-size:28px;color:var(--brand-taupe);margin-top:4px;">$ 00.000 (placeholder)</div>
+    </div>
+
+    <div class="card" style="padding:18px;display:flex;gap:12px;align-items:flex-start;">
+      <span class="badge badge-pendiente">Pendiente de confirmación</span>
+      <p style="font-size:13px;color:var(--text-secondary);margin:0;">Tu turno queda reservado provisoriamente. Si no se verifica la transferencia, el horario puede liberarse.</p>
+    </div>
+
+    <div class="field">
+      <label>Comprobante (opcional)</label>
+      <input type="text" placeholder="Pegá el número de operación o subí el comprobante">
+    </div>
+  </div>
+  <div class="turno-footer">
+    <a href="turno-5-confirmacion.html" class="btn btn-primary btn-block">Ya transferí, confirmar turno</a>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

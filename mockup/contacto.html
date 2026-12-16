@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto — Maru Esteves</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-left">
+    <a href="index.html" class="logo-mark">
+      <img src="assets/logo.jpg" alt="Maru Esteves — Estética Integral" style="height:44px;width:auto;border-radius:8px;">
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="quienes-somos.html">Quiénes somos</a>
+      <a href="servicios.html">Qué hacemos</a>
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+  </div>
+  <a href="turno-1-servicio.html" class="btn btn-primary">Reservar turno</a>
+  <button class="burger" onclick="toggleMobileMenu()"><span></span><span></span><span></span></button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Inicio</a>
+  <a href="quienes-somos.html">Quiénes somos</a>
+  <a href="servicios.html">Qué hacemos</a>
+  <a href="contacto.html">Contacto</a>
+  <a href="turno-1-servicio.html" class="btn btn-primary">Reservar turno</a>
+</div>
+
+<section class="section-cream" style="text-align:center;">
+  <span class="eyebrow">Hablemos</span>
+  <h1 style="font-size:40px;margin-top:12px;">Contacto</h1>
+</section>
+
+<section class="section-white" style="display:flex;gap:64px;flex-wrap:wrap;">
+  <div style="flex:1;min-width:320px;display:flex;flex-direction:column;gap:20px;">
+    <h2 style="font-size:26px;">Escribinos</h2>
+    <p style="color:var(--text-secondary);font-size:15px;">Completá el formulario y te respondemos a la brevedad. Para reservar un turno con pago de seña, usá el botón "Reservar turno".</p>
+    <form style="display:flex;flex-direction:column;gap:18px;max-width:440px;" onsubmit="event.preventDefault();">
+      <div class="field"><label>Nombre y apellido</label><input type="text" placeholder="Tu nombre"></div>
+      <div class="field"><label>Teléfono / WhatsApp</label><input type="text" placeholder="+54 9 ..."></div>
+      <div class="field"><label>Consulta</label><textarea placeholder="Contanos qué necesitás"></textarea></div>
+      <button class="btn btn-primary" style="align-self:flex-start;" type="submit">Enviar consulta</button>
+    </form>
+  </div>
+
+  <div style="flex:1;min-width:320px;display:flex;flex-direction:column;gap:24px;">
+    <div class="media-placeholder" style="height:260px;border-radius:16px;">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#B9AEA3" stroke-width="1.6"/><circle cx="8.5" cy="8.5" r="1.5" stroke="#B9AEA3" stroke-width="1.6"/><path d="M21 15l-5-5-11 11" stroke="#B9AEA3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Mapa / Ubicación</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      <div style="display:flex;gap:12px;align-items:flex-start;">
+        <strong style="min-width:110px;font-size:14px;color:var(--text-secondary);">Dirección</strong>
+        <span style="font-size:14px;">1ro de Mayo 301, Concordia, Entre Ríos, Argentina</span>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;">
+        <strong style="min-width:110px;font-size:14px;color:var(--text-secondary);">WhatsApp</strong>
+        <span style="font-size:14px;">+54 9 345 000-0000 (placeholder)</span>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;">
+        <strong style="min-width:110px;font-size:14px;color:var(--text-secondary);">Instagram</strong>
+        <span style="font-size:14px;">@maruesteves.estetica</span>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start;">
+        <strong style="min-width:110px;font-size:14px;color:var(--text-secondary);">Horarios</strong>
+        <span style="font-size:14px;">Lunes a viernes, 9 a 18h (placeholder)</span>
+      </div>
+    </div>
+    <a href="#" class="btn btn-primary" style="align-self:flex-start;">Escribinos por WhatsApp</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-col">
+    <h4>MARU ESTEVES — ESTÉTICA INTEGRAL</h4>
+    <span>1ro de Mayo 301</span>
+    <span>Concordia, Entre Ríos, Argentina</span>
+    <span>WhatsApp: +54 9 345 000-0000 (placeholder)</span>
+  </div>
+  <div class="footer-col">
+    <h4>Mapa del sitio</h4>
+    <a href="index.html">Inicio</a>
+    <a href="quienes-somos.html">Quiénes somos</a>
+    <a href="servicios.html">Qué hacemos</a>
+    <a href="contacto.html">Contacto</a>
+  </div>
+  <div class="footer-col">
+    <h4>Seguinos</h4>
+    <span>Instagram: @maruesteves.estetica</span>
+    <span>Horarios: Lun a Vie 9–18h (placeholder)</span>
+  </div>
+</footer>
+
+<div class="mockup-bar">Maqueta local · <a href="mapa-del-sitio.html">Ver todas las pantallas</a></div>
+<script src="js/app.js"></script>
+</body>
+</html>

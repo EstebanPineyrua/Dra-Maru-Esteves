@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1100">
+<title>Panel Admin · Servicios por empleado — Maru Esteves</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="admin-sidebar">
+    <span class="logo-text">MARU ESTEVES</span>
+    <a href="admin-dashboard.html" class="admin-nav-item"><span class="dot"></span>Dashboard</a>
+    <a href="admin-empleados.html" class="admin-nav-item"><span class="dot"></span>Empleados</a>
+    <a href="admin-servicios.html" class="admin-nav-item active"><span class="dot"></span>Servicios por empleado</a>
+    <a href="admin-precios.html" class="admin-nav-item"><span class="dot"></span>Precios</a>
+    <a href="admin-agenda.html" class="admin-nav-item"><span class="dot"></span>Agenda</a>
+    <a href="admin-transferencias.html" class="admin-nav-item"><span class="dot"></span>Transferencias / Señas</a>
+  </aside>
+  <main class="admin-main">
+    <div class="admin-topbar">
+      <h2 style="font-size:26px;">Servicios por empleado</h2>
+      <div class="field" style="min-width:240px;"><select><option>Nombre Apellido (placeholder) — Cosmetóloga</option><option>Nombre Apellido (placeholder) — Técnica en manicura</option></select></div>
+    </div>
+
+    <p style="font-size:14px;color:var(--text-secondary);margin-bottom:20px;">Tildá los servicios que puede realizar <strong>Nombre Apellido (placeholder) — Cosmetóloga</strong>.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:760px;">
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox" checked> Hifu Facial</label>
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox" checked> Yoga Facial</label>
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox"> Hifu Corporal (Liposonix)</label>
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox"> Depilación Láser Candela</label>
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox"> Micropigmentación de cejas</label>
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox"> Reiki</label>
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox"> Drenaje Linfático</label>
+      <label class="card" style="padding:16px;display:flex;align-items:center;gap:12px;"><input type="checkbox"> Soft Gel</label>
+    </div>
+
+    <button class="btn btn-primary" style="margin-top:24px;">Guardar cambios</button>
+  </main>
+</div>
+</body>
+</html>

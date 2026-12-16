@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa de pantallas — Maqueta Maru Esteves</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .screen-link { display:block; background:var(--bg-white); border:1px solid var(--border-default); border-radius:12px; padding:16px 20px; font-size:14px; font-weight:500; }
+  .screen-link:hover { border-color:var(--brand-taupe); }
+  .screen-group { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; margin-bottom:40px; }
+</style>
+</head>
+<body>
+<div class="container" style="padding-top:64px;padding-bottom:64px;">
+  <div style="display:flex;align-items:center;gap:16px;margin-bottom:8px;">
+    <img src="assets/logo.jpg" style="height:56px;border-radius:10px;">
+    <div>
+      <span class="eyebrow">Maqueta local — HTML/CSS (no funcional)</span>
+      <h1 style="font-size:32px;">Mapa de pantallas</h1>
+    </div>
+  </div>
+  <p style="color:var(--text-secondary);margin-bottom:40px;max-width:640px;">
+    Todas las pantallas diseñadas para el consultorio Dra. Maru Esteves. Redimensioná la ventana para ver el comportamiento responsive del sitio público y del flujo de turnos.
+  </p>
+
+  <h2 style="margin-bottom:16px;">1 · Sitio web público</h2>
+  <div class="screen-group">
+    <a class="screen-link" href="index.html">Inicio</a>
+    <a class="screen-link" href="quienes-somos.html">Quiénes somos</a>
+    <a class="screen-link" href="servicios.html">Qué hacemos (servicios + precios)</a>
+    <a class="screen-link" href="contacto.html">Contacto</a>
+  </div>
+
+  <h2 style="margin-bottom:16px;">2 · Flujo de turnos del cliente</h2>
+  <div class="screen-group">
+    <a class="screen-link" href="turno-1-servicio.html">1. Elegir servicio</a>
+    <a class="screen-link" href="turno-2-profesional.html">2. Elegir profesional</a>
+    <a class="screen-link" href="turno-3-resumen.html">3. Resumen y precio</a>
+    <a class="screen-link" href="turno-4-sena.html">4. Seña por transferencia</a>
+    <a class="screen-link" href="turno-5-confirmacion.html">5. Confirmación</a>
+  </div>
+
+  <h2 style="margin-bottom:16px;">3 · Panel administrativo (desktop, estilo app Mac)</h2>
+  <div class="screen-group">
+    <a class="screen-link" href="admin-dashboard.html">Dashboard</a>
+    <a class="screen-link" href="admin-empleados.html">Empleados</a>
+    <a class="screen-link" href="admin-servicios.html">Servicios por empleado</a>
+    <a class="screen-link" href="admin-precios.html">Precios</a>
+    <a class="screen-link" href="admin-agenda.html">Agenda</a>
+    <a class="screen-link" href="admin-transferencias.html">Transferencias / Señas</a>
+  </div>
+</div>
+</body>
+</html>

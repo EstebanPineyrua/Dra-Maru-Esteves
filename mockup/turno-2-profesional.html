@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservar turno · Elegir profesional — Maru Esteves</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="turno-shell">
+  <div class="turno-topbar">
+    <a href="turno-1-servicio.html" class="btn-ghost" style="font-size:18px;">←</a>
+    <strong style="font-size:15px;">Reservar turno</strong>
+  </div>
+  <div class="turno-steps">
+    <div class="step done"></div><div class="step active"></div><div class="step"></div><div class="step"></div><div class="step"></div>
+  </div>
+  <div class="turno-body">
+    <div>
+      <span class="eyebrow">Paso 2 de 5</span>
+      <h2 style="font-size:24px;margin-top:6px;">Elegí profesional</h2>
+      <p style="font-size:13px;color:var(--text-secondary);margin-top:6px;">Servicio seleccionado: <strong>Hifu Facial</strong> (placeholder de ejemplo)</p>
+    </div>
+
+    <div class="pro-row selected" onclick="selectCard(this,'.pro-row')">
+      <div class="avatar"></div>
+      <div style="flex:1;"><strong style="font-size:15px;">Cualquier profesional disponible</strong><div style="font-size:13px;color:var(--text-secondary);">Te asignamos quien tenga lugar más pronto</div></div>
+    </div>
+    <div class="pro-row" onclick="selectCard(this,'.pro-row')">
+      <div class="avatar"></div>
+      <div style="flex:1;"><strong style="font-size:15px;">Nombre Apellido (placeholder)</strong><div style="font-size:13px;color:var(--text-secondary);">Cosmetóloga</div></div>
+    </div>
+    <div class="pro-row" onclick="selectCard(this,'.pro-row')">
+      <div class="avatar"></div>
+      <div style="flex:1;"><strong style="font-size:15px;">Nombre Apellido (placeholder)</strong><div style="font-size:13px;color:var(--text-secondary);">Técnica en manicura y pedicura</div></div>
+    </div>
+    <div class="pro-row" onclick="selectCard(this,'.pro-row')">
+      <div class="avatar"></div>
+      <div style="flex:1;"><strong style="font-size:15px;">Nombre Apellido (placeholder)</strong><div style="font-size:13px;color:var(--text-secondary);">Especialista en micropigmentación</div></div>
+    </div>
+
+    <p style="font-size:12px;color:var(--text-secondary);text-align:center;">Nombres de profesionales a confirmar con el consultorio.</p>
+  </div>
+  <div class="turno-footer">
+    <a href="turno-3-resumen.html" class="btn btn-primary btn-block">Continuar</a>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

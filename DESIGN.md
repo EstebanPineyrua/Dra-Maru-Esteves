@@ -1,8 +1,12 @@
 # Diseño UX/UI — Dra. Maru Esteves (Centro de Estética)
 
-Diseño en Figma (sin código funcional) de tres piezas: sitio web público, flujo de turnos del cliente y panel administrativo de escritorio.
+Diseño de tres piezas: sitio web público, flujo de turnos del cliente y panel administrativo de escritorio. Es solo diseño/maqueta (UX/UI), sin código funcional ni lógica de negocio real.
 
-**Archivo de Figma:** https://www.figma.com/design/mFAPnU41U84EBw83uCr9Jc
+**Archivo de Figma (parcial — ver más abajo):** https://www.figma.com/design/mFAPnU41U84EBw83uCr9Jc
+
+**Maqueta local HTML/CSS (completa, las 16 pantallas):** `mockup/` en este repo. Abrí `mockup/mapa-del-sitio.html` en el navegador para ver el índice con todas las pantallas. No requiere servidor: funciona abriendo los archivos directamente (`file://`), o serviéndolos con cualquier servidor estático.
+
+La maqueta local se hizo porque el avance en Figma quedó bloqueado por el límite mensual de llamadas del plan Starter (ver abajo). Usa el mismo sistema de diseño (colores, tipografía, componentes) que ya se había definido en Figma, y cubre las 16 pantallas de las tres piezas, con interacciones de UI simuladas en JavaScript (sin backend): tabs de categorías, selección de servicio/profesional en el flujo de turnos, estados de botones. Es responsive de verdad (no hace falta frame aparte por breakpoint): redimensioná la ventana del navegador para ver el comportamiento mobile del sitio público y del flujo de turnos. El panel admin es de ancho fijo (no responsive), como corresponde a una app de escritorio.
 
 ## Estado actual: parcial, bloqueado por un límite de cuenta de Figma
 
@@ -52,7 +56,30 @@ El plan Starter además limita el archivo a **3 páginas en total**, así que se
 
 - **Inicio — Desktop (1440px):** nav, hero (con el texto institucional del cliente), "Por qué elegirnos" (tecnología de última generación / protocolos personalizados / equipo profesional), categorías destacadas (Rostro, Cuerpo, Uñas, Cejas y Pestañas), testimonios (contenido placeholder), banner de ubicación en Concordia + CTA de WhatsApp + mapa placeholder, footer.
 
-## Qué falta (bloqueado por el límite de Figma)
+## Pantallas de la maqueta local (`mockup/`)
+
+**1 · Sitio web público** (responsive, redimensionar para ver mobile)
+- `index.html` — Inicio
+- `quienes-somos.html` — Quiénes somos
+- `servicios.html` — Qué hacemos (servicios + precios, con tabs por categoría: Rostro, Cuerpo, Uñas, Cejas y Pestañas, Bienestar)
+- `contacto.html` — Contacto
+
+**2 · Flujo de turnos del cliente** (responsive, pensado mobile-first)
+- `turno-1-servicio.html` — Elegir servicio
+- `turno-2-profesional.html` — Elegir profesional
+- `turno-3-resumen.html` — Resumen y precio
+- `turno-4-sena.html` — Seña por transferencia (alias + 50% + estado "pendiente de confirmación")
+- `turno-5-confirmacion.html` — Confirmación del turno
+
+**3 · Panel administrativo** (ancho fijo, estilo app de escritorio Mac)
+- `admin-dashboard.html` — Dashboard
+- `admin-empleados.html` — Empleados
+- `admin-servicios.html` — Servicios por empleado
+- `admin-precios.html` — Precios
+- `admin-agenda.html` — Agenda semanal
+- `admin-transferencias.html` — Transferencias / Señas (quién transfirió, quién falta, marcar "pago confirmado" manualmente)
+
+## Qué falta todavía en el archivo de Figma (bloqueado por el límite de Figma)
 
 - **Inicio — Mobile**
 - **Quiénes somos** (desktop + mobile)
