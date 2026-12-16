@@ -150,6 +150,7 @@ section { padding: var(--sp-3xl); }
   .site-header { padding: var(--sp-md) var(--sp-lg); }
   .nav-left .nav-links, .site-header > .btn { display: none; }
   .burger { display: flex; }
+  .mobile-menu.open { position: fixed; top: 73px; left: 0; right: 0; max-height: calc(100vh - 73px); overflow-y: auto; z-index: 9; }
   h1 { font-size: 32px; }
   h2 { font-size: 26px; }
   section { padding: var(--sp-xl) var(--sp-lg); }
