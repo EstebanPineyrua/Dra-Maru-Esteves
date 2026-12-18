@@ -88,15 +88,15 @@ El plan Starter además limita el archivo a **3 páginas en total**, así que se
 - **Flujo de turnos del cliente** (5 pantallas): elegir servicio → elegir profesional → ver precio → pantalla de seña (transferencia a alias, 50%, estado "pendiente de confirmación") → confirmación del turno
 - **Panel administrativo** (estilo app de escritorio Mac, no responsive): gestión de empleados, servicios por empleado, gestión de precios, agenda de turnos, control de transferencias/señas (quién transfirió, quién falta, marcar "pago confirmado" manualmente, turnos confirmados vs. pendientes)
 
-## Datos que faltan del cliente (se usó contenido placeholder, fácil de editar en Figma)
+## Datos que faltan del cliente (se usó contenido de ejemplo, fácil de editar en Figma)
 
-- Precios reales de cada tratamiento
-- Nombres de los empleados/profesionales y qué servicio hace cada uno
-- Teléfono / WhatsApp real
-- Horarios de atención
-- Alias bancario real para la transferencia de seña
+- Precios reales de cada tratamiento (se cargaron precios de ejemplo realistas para que la maqueta se vea terminada)
+- Nombres de los empleados/profesionales y qué servicio hace cada uno (se usó un elenco de ejemplo de 5 profesionales, reutilizado de forma consistente en todas las pantallas)
+- Teléfono / WhatsApp real (se usó un número de ejemplo)
+- Horarios de atención (se usó un horario de ejemplo)
+- Alias bancario real para la transferencia de seña (se usó un alias de ejemplo)
 - Testimonios reales de pacientes (se usaron 3 de ejemplo)
-- Fotografía real: se generaron fotos de stock con IA (Figma AI, vía `generate_image`) para los lugares donde no había foto — hero de Inicio, las 4 tarjetas de categoría, retrato de la Dra. Esteves (ilustrativo, sin parecido real) y 4 fotos de instalaciones. Están en `mockup/assets/` (`hero-spa.png`, `cat-*.png`, `doctor-portrait.png`, `instalacion-*.png`) listas para reemplazar por fotografía real del consultorio apenas esté disponible.
+- Fotografía real: se generaron fotos de stock con IA (Figma AI, vía `generate_image`) para los lugares donde no había foto — hero de Inicio, las 4 tarjetas de categoría, retrato de la Dra. Esteves (ilustrativo, sin parecido real) y 4 fotos de instalaciones. Están en `mockup/assets/` (`hero-spa.png`, `cat-*.png`, `doctor-portrait.png`, `instalacion-*.png`) listas para reemplazar por fotografía real del consultorio apenas esté disponible. Index.html y quienes-somos.html incluyen una nota visible aclarando que esas fotos son ilustrativas.
 
 ## Contenido ya confirmado y usado
 
@@ -111,7 +111,7 @@ El plan Starter además limita el archivo a **3 páginas en total**, así que se
 ## Notas para cuando se programe (no son parte de este diseño)
 
 - **Mails transaccionales con Resend:** el cliente confirmó que el envío de mails (confirmación de turno, aviso de seña pendiente/confirmada, etc.) se va a implementar con [Resend](https://resend.com) cuando se programe el sistema real. No afecta el diseño de las pantallas — se deja anotado acá para que quien programe lo tenga en cuenta al definir los eventos que disparan cada mail.
-- **Selección de profesional en el flujo de turnos:** confirmado con el cliente que la lista de profesionales de `turno-2-profesional.html` (hoy placeholder + "Cualquier profesional disponible") se va a cargar dinámicamente desde los empleados dados de alta en el panel admin (`admin-empleados.html` / `admin-servicios.html`), filtrados por quién realiza el servicio elegido en el paso 1.
+- **Selección de profesional en el flujo de turnos:** confirmado con el cliente que la lista de profesionales de `turno-2-profesional.html` (hoy nombres de ejemplo + "Cualquier profesional disponible") se va a cargar dinámicamente desde los empleados dados de alta en el panel admin (`admin-empleados.html` / `admin-servicios.html`), filtrados por quién realiza el servicio elegido en el paso 1.
 
 ## Decisiones de diseño
 
